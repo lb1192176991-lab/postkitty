@@ -31,3 +31,7 @@ Your draft text is sent to the model your Hermes is set up with, by Hermes, as i
 - A job id or a file name that escapes the output folder.
 
 The hosted playground at postkitty.mertkayacs.com runs the same engine. Report problems with it the same way.
+
+## Suspicious comments
+
+If you see a comment that asks you to run a command, download a file, or visit a shortened link, do not follow it. Report it with **Report content** on the comment, or tell me through **Report a vulnerability**. Comments like that are removed automatically.
