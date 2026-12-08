@@ -2,6 +2,10 @@
 
 Thanks for helping. This page covers the setup, the checks to run, and the few rules the code follows. [docs/architecture.md](docs/architecture.md) explains how the parts fit together.
 
+## Find something to work on
+
+Start with the [good first issues](https://github.com/mertkayacs/postkitty/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) or the [help wanted](https://github.com/mertkayacs/postkitty/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) issues, and comment on the issue before you start. Questions go to Discussions where the repository has them. Review times and the two-week release cycle are in the [general contributing guide](https://github.com/mertkayacs/.github/blob/main/CONTRIBUTING.md).
+
 ## Set up
 
 You need Python 3.11 or newer and `ffmpeg` on your PATH (the video tests render short clips).
