@@ -1,0 +1,20 @@
+{
+  "$schema": "https://raw.githubusercontent.com/googleapis/release-please/main/schemas/config.json",
+  "bootstrap-sha": "d0c3ced572d4340b632dffa8dc5daba4ea3dc9c0",
+  "include-component-in-tag": false,
+  "include-v-in-tag": true,
+  "initial-version": "0.1.0",
+  "packages": {
+    ".": {
+      "release-type": "python",
+      "changelog-path": "CHANGELOG.md",
+      "package-name": "postkitty",
+      "extra-files": [
+        "engine/__init__.py",
+        "plugin.yaml",
+        ".github/catalog-entry.yaml",
+        "skills/postkitty/SKILL.md"
+      ]
+    }
+  }
+}
