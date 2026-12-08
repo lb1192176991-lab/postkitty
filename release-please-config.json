@@ -11,8 +11,14 @@
       "package-name": "postkitty",
       "extra-files": [
         "engine/__init__.py",
-        "plugin.yaml",
-        ".github/catalog-entry.yaml",
+        {
+          "type": "generic",
+          "path": "plugin.yaml"
+        },
+        {
+          "type": "generic",
+          "path": ".github/catalog-entry.yaml"
+        },
         "skills/postkitty/SKILL.md"
       ]
     }
