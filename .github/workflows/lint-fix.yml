@@ -1,0 +1,17 @@
+name: Lint autofix
+
+on:
+  schedule:
+    - cron: "0 5 * * 1"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  lint-fix:
+    permissions:
+      contents: write
+      pull-requests: write
+    uses: mertkayacs/.github/.github/workflows/lint-fix.yml@a5eadf9026ec912cb0e6f04b280f800c058ba551 # v2
+    with:
+      language: python
